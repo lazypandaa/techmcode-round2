@@ -16,7 +16,7 @@ export default function AppRoutes() {
         path="/sign-in/*"
         element={
           <div className="flex min-h-screen items-center justify-center bg-gray-50 dark:bg-gray-950">
-            <SignIn routing="path" path="/sign-in" signUpUrl="/sign-up" />
+            <SignIn routing="hash" signUpUrl="#/sign-up" />
           </div>
         }
       />
@@ -24,7 +24,7 @@ export default function AppRoutes() {
         path="/sign-up/*"
         element={
           <div className="flex min-h-screen items-center justify-center bg-gray-50 dark:bg-gray-950">
-            <SignUp routing="path" path="/sign-up" signInUrl="/sign-in" />
+            <SignUp routing="hash" signInUrl="#/sign-in" />
           </div>
         }
       />
